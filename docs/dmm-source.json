@@ -1,0 +1,27 @@
+{
+  "format": "dmm-source",
+  "protocolVersion": "1.0",
+  "sourceId": "limeflash-ember",
+  "name": "Ember by limeflash",
+  "gameId": "deadlock",
+  "description": "Ember, a free McGinnis skin with her own model, gun, turret, effects, portraits and menu poses. The model was made with generative AI and reworked.",
+  "homepageUrl": "https://limeflash.github.io/ember-mcginnis/",
+  "iconUrl": "https://limeflash.github.io/ember-mcginnis/img/icon.png",
+  "catalog": {
+    "kind": "static",
+    "indexUrl": "./catalog.json"
+  },
+  "networkOrigins": {
+    "api": [
+      "https://limeflash.github.io"
+    ],
+    "downloads": [
+      "https://github.com",
+      "https://release-assets.githubusercontent.com",
+      "https://objects.githubusercontent.com"
+    ],
+    "media": [
+      "https://limeflash.github.io"
+    ]
+  }
+}

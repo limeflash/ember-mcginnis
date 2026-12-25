@@ -1,0 +1,95 @@
+{
+  "id": "ember",
+  "title": "Ember - McGinnis Skin",
+  "availability": "available",
+  "isNsfw": false,
+  "descriptionFormat": "markdown",
+  "description": "Ember replaces McGinnis with a new mechanic: her own model, gun, turret, backpack, ability effects, portraits, icons and menu poses.\n\n- Only you see the skin.\n- Use one McGinnis skin at a time.\n- The optional name file shows \"Ember\" in the hero lists. Turn it off when a new hero comes out, until it is updated.\n\nThe base model and textures were made with generative AI (Tripo) and reworked. Deadlock and McGinnis belong to Valve.",
+  "author": "limeflash",
+  "hero": "mcginnis",
+  "contentType": "skins",
+  "tags": [
+    "mcginnis",
+    "ember",
+    "mechanic",
+    "ai-generated"
+  ],
+  "homepageUrl": "https://limeflash.github.io/ember-mcginnis/",
+  "images": [
+    "https://limeflash.github.io/ember-mcginnis/img/cover.jpg",
+    "https://limeflash.github.io/ember-mcginnis/img/model.jpg",
+    "https://limeflash.github.io/ember-mcginnis/img/portraits.jpg",
+    "https://limeflash.github.io/ember-mcginnis/img/hero_page.jpg"
+  ],
+  "release": {
+    "id": "ember-1.0",
+    "contentRevision": "1cfc84f5c59624e5",
+    "version": "1.0",
+    "artifacts": [
+      {
+        "id": "ember-skin",
+        "filename": "Ember_McGinnis_1.0.zip",
+        "format": "zip",
+        "download": {
+          "url": "https://github.com/limeflash/ember-mcginnis/releases/download/v1.0/Ember_McGinnis_1.0.zip"
+        },
+        "size": 207335265,
+        "hashes": {
+          "sha256": "1cfc84f5c59624e5ed524d0c7108ca0175c9a49b230dbb2e91b11b05a4eef7bf"
+        }
+      },
+      {
+        "id": "ember-name",
+        "filename": "Ember_name_optional_1.0.zip",
+        "format": "zip",
+        "download": {
+          "url": "https://github.com/limeflash/ember-mcginnis/releases/download/v1.0/Ember_name_optional_1.0.zip"
+        },
+        "size": 30730,
+        "hashes": {
+          "sha256": "5c86be8e09b1d046cfa629cac9b01b3c2116892bf88546a744942e14dfbe0c85"
+        }
+      }
+    ],
+    "installation": {
+      "mode": "components",
+      "components": [
+        {
+          "id": "skin",
+          "label": "Ember skin",
+          "files": [
+            {
+              "artifactId": "ember-skin",
+              "path": "pak90_dir.vpk"
+            }
+          ]
+        },
+        {
+          "id": "name",
+          "label": "Name \"Ember\" in hero lists",
+          "files": [
+            {
+              "artifactId": "ember-name",
+              "path": "pak89_dir.vpk"
+            }
+          ]
+        }
+      ],
+      "requiredComponents": [
+        "skin"
+      ],
+      "choiceGroups": [
+        {
+          "id": "extras",
+          "label": "Extras",
+          "componentIds": [
+            "name"
+          ],
+          "defaultComponentIds": [],
+          "minSelections": 0,
+          "maxSelections": 1
+        }
+      ]
+    }
+  }
+}
