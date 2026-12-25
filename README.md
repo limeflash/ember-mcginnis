@@ -41,7 +41,7 @@ Voice lines and most animations in the match are the original ones.
 2. In the manager open **Mods Library** and choose **Add Local Mod**.
 3. Pick the zip, add it and turn it on.
 
-**Manager 2.4 or newer** can also follow this project and offer updates. Open **Settings > Mods > Mod sources > Add source** and paste:
+**Later, with manager 2.4** (not out yet, 2.3 cannot do this), the manager can follow this project and offer updates. Open **Settings > Mods > Mod sources > Add source** and paste:
 
 ```text
 https://limeflash.github.io/ember-mcginnis/dmm-source.json

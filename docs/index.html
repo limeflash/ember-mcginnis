@@ -76,9 +76,7 @@
   <div class="ways">
     <div><h3>With Deadlock Mod Manager</h3>
       <ol><li>Download <a href="https://github.com/limeflash/ember-mcginnis/releases/latest">Ember_McGinnis.zip</a>, 198 MB.</li><li>In the manager open Mods Library and choose Add Local Mod.</li><li>Pick the zip, add it and turn it on.</li></ol>
-      <p>From version 2.4 the manager can also install it from this page and tell you about updates.</p>
-      <a class="b" href="deadlock-mod-manager://sources/install?url=https%3A%2F%2Flimeflash.github.io%2Fember-mcginnis%2Fdmm-source.json&amp;source=limeflash-ember&amp;listing=ember">Install with Mod Manager 2.4</a>
-      <p class="src"><span>Or add this source by hand:</span> <code id="src">https://limeflash.github.io/ember-mcginnis/dmm-source.json</code> <button type="button" id="copy">Copy address</button></p></div>
+      <p>One-click install from this page needs manager 2.4, which is not out yet. The button will appear here when it is.</p></div>
     <div><h3>By hand</h3>
       <ol><li>Download the zip and open it.</li><li>Put <code>pak90_dir.vpk</code> into <code>Deadlock\game\citadel\addons</code>.</li><li>Start the game. Addons must be enabled in <code>gameinfo.gi</code>.</li></ol>
       <p>If you already have a file with this name, use another number from 01 to 99.</p></div>
@@ -101,7 +99,6 @@
   <p class="end"><a href="https://github.com/limeflash/ember-mcginnis">Project on GitHub</a> <a href="https://github.com/limeflash/ember-mcginnis/issues">Report a problem</a></p>
 </footer>
 <script>
-const c=document.getElementById('copy');c.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById('src').textContent);c.textContent='Copied'}catch{c.textContent='Select and copy the address'}setTimeout(()=>c.textContent='Copy address',2500)};
 const v=document.querySelector('video');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)new IntersectionObserver(e=>e[0].isIntersecting?v.play().catch(()=>{}):v.pause(),{threshold:.3}).observe(v);else v.controls=true;
 </script>
 </body>
