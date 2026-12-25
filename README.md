@@ -71,4 +71,8 @@ The base model, props and textures were made with generative AI ([Tripo](https:/
 
 Deadlock, McGinnis, her skeleton, animations and sounds belong to Valve. This is a fan work and is not connected with Valve. The project page uses the [Jost](https://github.com/indestructible-type/Jost) typeface under the SIL Open Font License.
 
+## License
+
+Copyright (c) 2026 limeflash. All rights reserved. Ember is free to play with and to show in videos and streams. Please share the link instead of uploading the files elsewhere, and do not sell it. Full terms: [LICENSE.md](LICENSE.md).
+
 If you like Ember, a star helps other players find her.
